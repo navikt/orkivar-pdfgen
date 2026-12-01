@@ -78,7 +78,7 @@
   },
   {
     "family": "Noto Sans Simplified Chinese",
-    "path": "NotoSansSC-Regular.ttf",
+    "path": "NotoSansSimplifiedChinese-Regular.ttf",
     "weight": 400,
     "style": "NORMAL",
     "subset": false
