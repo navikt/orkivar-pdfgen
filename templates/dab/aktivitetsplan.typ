@@ -23,7 +23,7 @@
 )
 
 // ─── Typography ──────────────────────────────────────────────────────────────
-#set text(font: ("Source Sans Pro", "Noto Color Emoji", "DejaVu Sans", "Noto Sans JP", "Noto Sans Myanmar", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Gujarati", "Noto Sans Simplified Chinese"), fill: rgb("#262626"), size: 12pt)
+#set text(font: ("Source Sans Pro", "Noto Color Emoji", "DejaVu Sans", "Noto Sans JP", "Noto Sans Myanmar", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Simplified Chinese", "Noto Sans Gujarati"), fill: rgb("#262626"), size: 12pt)
 
 // Suppress default paragraph leading so spacing is controlled explicitly
 #set par(leading: 0.65em)
